@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/gsn/Developer/workflow log:*)",
+      "Bash(git -C /Users/gsn/Developer/workflow diff HEAD~1 HEAD)",
+      "Bash(tree:*)",
+      "Bash(pnpm link:*)",
+      "Bash(pnpm build:*)",
+      "Bash(pnpm pack:*)",
+      "Bash(pnpm approve-builds:*)",
+      "Bash(git log:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
